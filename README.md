@@ -6,6 +6,9 @@ Run a team of AI agents in Rex. On Apple Silicon, install Embo with Homebrew:
 brew install sbsto/tap/embo
 ```
 
+If Homebrew reports an untrusted tap, review the [formula](Formula/embo.rb).
+If you trust it, run `brew trust --formula sbsto/tap/embo` and retry the install.
+
 Install [Rex](https://www.superlogical.com/rex/) with its CLI and sign in to
 OpenCode, Codex or agy. Open a local Rex terminal in your project and run:
 
