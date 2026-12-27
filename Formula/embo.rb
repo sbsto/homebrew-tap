@@ -1,29 +1,29 @@
 class Embo < Formula
   desc "Run a team of AI agents in Rex"
   homepage "https://github.com/sbsto/homebrew-tap"
-  version "0.2.1"
+  version "0.2.2"
 
   on_macos do
     on_arm do
-      url "https://github.com/sbsto/homebrew-tap/releases/download/v0.2.1/embo-darwin-arm64.tar.gz"
-      sha256 "faf5fab8d8d231d632c0dcfd444d2b3bf00e3c3b14c7f4eb4944407bb712cc13"
+      url "https://github.com/sbsto/homebrew-tap/releases/download/v0.2.2/embo-darwin-arm64.tar.gz"
+      sha256 "4dadf09c289b25e274468157fa11203900ceee6df0afdff78639d6d6953a4ccb"
     end
 
     on_intel do
-      url "https://github.com/sbsto/homebrew-tap/releases/download/v0.2.1/embo-darwin-amd64.tar.gz"
-      sha256 "0432737cb7946cefaf6f8e014dc119887f598e6dca6c28d97812b183b98102e5"
+      url "https://github.com/sbsto/homebrew-tap/releases/download/v0.2.2/embo-darwin-amd64.tar.gz"
+      sha256 "7dbe3c4c2e8a8c93ea48ef66a0e88d403cdaf9c159b5fe9604725e013c37033b"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/sbsto/homebrew-tap/releases/download/v0.2.1/embo-linux-amd64.tar.gz"
-      sha256 "1bb632908881b3a15386534f9d6b0cd6e149740cee173639f0a27ece39dbf3e6"
+      url "https://github.com/sbsto/homebrew-tap/releases/download/v0.2.2/embo-linux-amd64.tar.gz"
+      sha256 "10fb1fb2a155706e338011206b4e68772e53a82037a579dbcd42e4b1d6f8eaec"
     end
 
     on_arm do
-      url "https://github.com/sbsto/homebrew-tap/releases/download/v0.2.1/embo-linux-arm64.tar.gz"
-      sha256 "f35deadc5e23ba35a49ac8e00803a1e33db7547d23e3ae338c1eeb54af55a8be"
+      url "https://github.com/sbsto/homebrew-tap/releases/download/v0.2.2/embo-linux-arm64.tar.gz"
+      sha256 "af31bc80795d4083ccb8aa61dd280dd1904fde25ca59905ef3823d543a07aa5b"
     end
   end
 
