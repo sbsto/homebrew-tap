@@ -1,6 +1,10 @@
 # Embo
 
-Run a team of AI agents in Rex. On Apple Silicon, install Embo with Homebrew:
+Run a team of AI agents in Rex. Homebrew and mise support Apple Silicon and
+Intel Macs, plus Linux on x86-64 and ARM64. The package manager selects the
+matching build.
+
+## Homebrew
 
 ```sh
 brew install sbsto/tap/embo
@@ -8,6 +12,8 @@ brew install sbsto/tap/embo
 
 If Homebrew reports an untrusted tap, review the [formula](Formula/embo.rb).
 If you trust it, run `brew trust --formula sbsto/tap/embo` and retry the install.
+
+## Mac setup
 
 Install [Rex](https://www.superlogical.com/rex/) with its CLI and sign in to
 OpenCode, Codex or agy. Open a local Rex terminal in your project and run:
@@ -26,15 +32,31 @@ To connect to an existing hub on a trusted, paired Rex host, use
 
 ## mise
 
-On Apple Silicon or Linux x64 with glibc:
+On Mac or Linux:
 
 ```sh
 mise use -g github:sbsto/homebrew-tap@latest
 embo --help
 ```
 
-On Linux, `embo serve` runs the hub in the foreground. The Mac setup commands
-and bundled Rex interface are for Apple Silicon.
+## Linux setup
+
+Run `embo serve` in the foreground. From a second terminal, run `embo agents`.
+The Mac setup commands and bundled Rex interface are macOS features.
+
+## Manual downloads
+
+Choose the archive and matching `.sha256` file from the same
+[release](https://github.com/sbsto/homebrew-tap/releases/latest).
+
+| Platform | Archive |
+| --- | --- |
+| Mac, Apple Silicon | `embo-darwin-arm64.tar.gz` |
+| Mac, Intel | `embo-darwin-amd64.tar.gz` |
+| Linux, x86-64 | `embo-linux-amd64.tar.gz` |
+| Linux, ARM64 | `embo-linux-arm64.tar.gz` |
+
+Verify the checksum before extracting. The Mac archives include `install-mac.sh`.
 
 ## Updates
 
