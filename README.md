@@ -44,6 +44,29 @@ embo --help
 Run `embo serve` in the foreground. From a second terminal, run `embo agents`.
 The Mac setup commands and bundled Rex interface are macOS features.
 
+## MCP servers
+
+From an owner terminal on the hub, register a trusted server and choose
+which tools an agent can use:
+
+```sh
+embo mcp add docs --url https://docs.example.org/mcp --desc 'Search documentation'
+embo mcp set chief docs on-demand --tools search
+embo mcp access chief
+embo mcp --help
+```
+
+`on` lists tools immediately, `on-demand` loads schemas when requested, and
+`off` hides and blocks the server. The default for new servers is `on-demand`;
+use `--default off` for sensitive services. Plan mode keeps the same grants.
+Codex receives a bridge on managed launches. OpenCode and Antigravity can use
+`embo mcp tools` and `embo mcp call docs__search` in managed turns.
+
+Use `--auth token` for a hidden prompt or `--auth oauth` followed by
+`embo mcp login NAME`. Use `--secret-env NAME` for local stdio credentials.
+Keep secrets out of URLs, descriptions and command arguments. Tool results
+are visible to the agent. Only register programs you trust with your account.
+
 ## Manual downloads
 
 Choose the archive and matching `.sha256` file from the same
