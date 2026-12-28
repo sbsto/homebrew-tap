@@ -155,5 +155,16 @@ Verify the checksum before extracting. The Mac archives include `install-mac.sh`
 
 ## Updates
 
-Between agent turns, use `brew upgrade sbsto/tap/inko` or
-`mise upgrade github:sbsto/homebrew-tap`, then reopen Inko.
+On a Mac hosting its own hub, Homebrew installations from v0.2.15 support
+`inko update --check` and `inko update`. The first reads the published
+formula and running hub version without changing services. The second waits
+briefly for work to finish, upgrades the formula if needed, activates the
+new hub and refreshes an installed phone bridge. Phones may disconnect
+briefly and pending invitations expire. Paired devices remain registered.
+If work is still active or held, finish it and retry. If the CLI is already
+current, retrying can finish activation without downloading it again.
+
+For an older Homebrew CLI, upgrade `sbsto/tap/inko` once with Homebrew
+before using the new updater. Remote hubs must be updated on their host.
+For mise, use `mise upgrade github:sbsto/homebrew-tap` between turns, then
+reopen Inko. Linux services remain under your service manager's control.
