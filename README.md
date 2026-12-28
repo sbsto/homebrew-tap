@@ -51,7 +51,7 @@ To connect to an existing hub on a trusted, paired Rex host, use
 
 After `inko init`, open Tailscale on the Mac and sign in. Run `inko pair`
 in a private terminal on the Mac. Inko installs a per-user phone bridge
-and opens Tailscale in your browser. Approve **lab-mgr** with the same
+and opens Tailscale in your browser. Approve the bridge shown by Inko with the same
 account. Your network needs MagicDNS and HTTPS certificates enabled.
 Issuing the first certificate can take a minute. Tailscale certificates
 publish the bridge DNS name in public certificate transparency logs.
@@ -61,11 +61,13 @@ the entire line containing the host and six-digit code. It expires after
 five minutes or three incorrect attempts. Run `inko devices` to see paired
 phones and `inko revoke DEVICE_ID` to disconnect one.
 
-The Mac bridge uses `lab-mgr` on your own network. If that name is already
-taken, pair on the existing hub. If Tailscale assigned a suffix such as
-`lab-mgr-1`, ask your admin to confirm which device is the new bridge in
-Tailscale Machines. Once the old name is free, rename the new bridge to
-`lab-mgr` and rerun `inko pair`. Keep the private state directory intact.
+New Mac and Linux phone bridges use `inko` on your own network. If another
+device uses that name, Inko tries a name based on the machine, such as
+`studio-inko`. This can make the machine name public in the certificate
+logs. Use iPhone build 15 or later for these names. Existing `lab-mgr`
+bridges keep their name, registration and paired devices. If both names
+are taken, ask your admin to identify the new bridge in Tailscale Machines
+and free the requested name. Keep the private state directory intact.
 The bridge starts at login. Keep the Mac awake and connected to use it.
 On a fresh Mac, state lives in `~/.config/inko/phone` and the LaunchAgent
 is `~/Library/LaunchAgents/com.sbsto.inko.phone.plist`. After a CLI upgrade,
@@ -98,8 +100,7 @@ The Mac setup commands and bundled Rex interface are macOS features.
 
 Install a trusted executable named `inko-NAME` beside the Inko binary, in
 `~/.local/bin`, or on your `PATH`, in that order of precedence. Run it from
-an owner terminal with `inko NAME [arguments...]`. For example, if you have
-installed `inko-telegram`, run `inko telegram setup`. Plugins are installed
+an owner terminal with `inko NAME [arguments...]`. Plugins are installed
 separately and run with your account's permissions. Built-in commands take
 precedence. Put plugin options after the name, for example `inko NAME --json`.
 Inko rejects `inko --json NAME` locally for external commands.
