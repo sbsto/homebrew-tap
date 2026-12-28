@@ -1,6 +1,6 @@
 cask "inko-app" do
-  version "0.1.25"
-  sha256 "a473195938bcce4c009ba9d3adc0aeb98029d82696fc99e81af572b5cd2fcc5a"
+  version "0.1.26"
+  sha256 "ed6a1c12cb106980a6f382692c7206a8caeeb445d5d2098b376490b08523ac6f"
 
   url "https://github.com/sbsto/homebrew-tap/releases/download/inko-app-v#{version}/Inko-#{version}-universal.zip"
   name "Inko"
@@ -10,6 +10,7 @@ cask "inko-app" do
   depends_on macos: :sequoia
 
   app "Inko.app"
+  binary "#{appdir}/Inko.app/Contents/Helpers/inko"
 
   zap trash: [
     "~/Library/Caches/com.sbsto.sable.mac",
