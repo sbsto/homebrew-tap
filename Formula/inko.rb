@@ -1,29 +1,29 @@
 class Inko < Formula
-  desc "Run a team of AI agents in Rex"
+  desc "Run a team of AI agents on your Mac or Linux machine"
   homepage "https://github.com/sbsto/homebrew-tap"
-  version "0.2.25"
+  version "0.2.26"
 
   on_macos do
     on_arm do
-      url "https://github.com/sbsto/homebrew-tap/releases/download/v0.2.25/inko-darwin-arm64.tar.gz"
-      sha256 "4a58c436dabd5773cb8e95465176a4cd520af6fb2c274f3b5ce6914f668717a6"
+      url "https://github.com/sbsto/homebrew-tap/releases/download/v0.2.26/inko-darwin-arm64.tar.gz"
+      sha256 "4738e333a23474e1299d9bf814c806641c0708c4759390e2dd01de04f3dfa0a8"
     end
 
     on_intel do
-      url "https://github.com/sbsto/homebrew-tap/releases/download/v0.2.25/inko-darwin-amd64.tar.gz"
-      sha256 "73945f7a0cf39c4d2713d45dcfed52c38d3667eaf947d05474936c3464a204d1"
+      url "https://github.com/sbsto/homebrew-tap/releases/download/v0.2.26/inko-darwin-amd64.tar.gz"
+      sha256 "794acf2f00e66815252d54ed987cf8e6535506ccc42836b6cfd2c6359825ce7e"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/sbsto/homebrew-tap/releases/download/v0.2.25/inko-linux-amd64.tar.gz"
-      sha256 "a7d8b3dec4212cbe7033d80200eadb4a59f2ac5c467a2144a80e8620ae22596d"
+      url "https://github.com/sbsto/homebrew-tap/releases/download/v0.2.26/inko-linux-amd64.tar.gz"
+      sha256 "22a4291d692c0e23abda8247d283822a2eff3a91526cd425106bc284d8007844"
     end
 
     on_arm do
-      url "https://github.com/sbsto/homebrew-tap/releases/download/v0.2.25/inko-linux-arm64.tar.gz"
-      sha256 "c25e80c15e185c2760e3360e576eb7d6e28cddd3b1fe745912289600025f0bcf"
+      url "https://github.com/sbsto/homebrew-tap/releases/download/v0.2.26/inko-linux-arm64.tar.gz"
+      sha256 "46886aadc5bf367918e3039beba4c5828e226526df94b5f2f8e1501cb15cc6ea"
     end
   end
 
@@ -37,8 +37,8 @@ class Inko < Formula
     return "Run inko serve to start the hub in the foreground." if OS.linux?
 
     <<~EOS
-      Install Rex and sign in to OpenCode, Codex or agy.
-      Run inko init in a local Rex terminal to set up your hub.
+      Sign in to OpenCode, Codex or agy.
+      Run inko init to set up your hub.
       To pair an iPhone, sign in to Tailscale and run inko pair on your Mac.
     EOS
   end
