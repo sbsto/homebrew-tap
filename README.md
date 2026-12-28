@@ -37,7 +37,9 @@ OpenCode, Codex or agy. Open a local Rex terminal in your project and run:
 inko init
 ```
 
-Choose a client and model. Inko starts a local hub and opens your chat.
+Choose an installed AI client and a model with the arrow keys, then press
+Enter. Type to filter long model lists. Inko starts a local hub and opens
+your chat.
 Run `inko` to return, or `inko hub` to see which hub you are using.
 Agents can run commands and edit files with your account's permissions.
 Use a project and AI provider you trust.
