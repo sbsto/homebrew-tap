@@ -1,29 +1,29 @@
 class Inko < Formula
   desc "Run a team of AI agents in Rex"
   homepage "https://github.com/sbsto/homebrew-tap"
-  version "0.2.10"
+  version "0.2.11"
 
   on_macos do
     on_arm do
-      url "https://github.com/sbsto/homebrew-tap/releases/download/v0.2.10/inko-darwin-arm64.tar.gz"
-      sha256 "c8f07ab0b15eabe74f5de41fd2567ab83a5c87f58025ca0d841e4764bd553135"
+      url "https://github.com/sbsto/homebrew-tap/releases/download/v0.2.11/inko-darwin-arm64.tar.gz"
+      sha256 "afd0f42893ac08aac94bf4e17d74059b81d7e3b8aa40f50e5e3121c3a3723626"
     end
 
     on_intel do
-      url "https://github.com/sbsto/homebrew-tap/releases/download/v0.2.10/inko-darwin-amd64.tar.gz"
-      sha256 "4a3df90516e6a0a5d98b41b668855c28c6458d42c1ba85f24008c18c8a04c04d"
+      url "https://github.com/sbsto/homebrew-tap/releases/download/v0.2.11/inko-darwin-amd64.tar.gz"
+      sha256 "e86817832a183af74c49e438807f1b24bda2f871866c81c9f380520ae973bd80"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/sbsto/homebrew-tap/releases/download/v0.2.10/inko-linux-amd64.tar.gz"
-      sha256 "bb6dfec5fc11f5e5ed3bbaadd5876e68053c0f205a62b34630fe654410c21897"
+      url "https://github.com/sbsto/homebrew-tap/releases/download/v0.2.11/inko-linux-amd64.tar.gz"
+      sha256 "bd21f9940e9f39917dc5e0b9543146ecf316c5a48afd45ad7963f1ec07a5df46"
     end
 
     on_arm do
-      url "https://github.com/sbsto/homebrew-tap/releases/download/v0.2.10/inko-linux-arm64.tar.gz"
-      sha256 "07608a581ea3681bc3d495942c4104bd3cf5e9af8f5110183f4ce48a90f04ac1"
+      url "https://github.com/sbsto/homebrew-tap/releases/download/v0.2.11/inko-linux-arm64.tar.gz"
+      sha256 "0ab5cdf27d236719cbe4458556426c77633402bd5fda03115487eb574d479936"
     end
   end
 

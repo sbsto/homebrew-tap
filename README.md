@@ -89,7 +89,8 @@ Install a trusted executable named `inko-NAME` beside the Inko binary, in
 an owner terminal with `inko NAME [arguments...]`. For example, if you have
 installed `inko-telegram`, run `inko telegram setup`. Plugins are installed
 separately and run with your account's permissions. Built-in commands take
-precedence.
+precedence. Put plugin options after the name, for example `inko NAME --json`.
+Inko rejects `inko --json NAME` locally for external commands.
 
 ## MCP servers
 
