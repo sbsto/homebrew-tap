@@ -132,14 +132,6 @@ Use `--auth token` for a hidden prompt or `--auth oauth` followed by
 Keep secrets out of URLs, descriptions and command arguments. Tool results
 are visible to the agent. Only register programs you trust with your account.
 
-## Shared rooms
-
-Use `inko users add NAME`, then `inko rooms create ROOM AGENT NAME` and
-`inko rooms list`. A room shares its entire text history with its members.
-Use a dedicated agent: it keeps its native session, workspace and tool
-permissions. On a local Mac hub, `inko pair --user NAME` sets up the bundled
-phone bridge. On Linux, configure the phone service first.
-
 ## Manual downloads
 
 Choose the archive and matching `.sha256` file from the same
