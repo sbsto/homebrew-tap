@@ -61,6 +61,15 @@ inko --help
 Run `inko serve` in the foreground. From a second terminal, run `inko agents`.
 The Mac setup commands and bundled Rex interface are macOS features.
 
+## External commands
+
+Install a trusted executable named `inko-NAME` beside the Inko binary, in
+`~/.local/bin`, or on your `PATH`, in that order of precedence. Run it from
+an owner terminal with `inko NAME [arguments...]`. For example, if you have
+installed `inko-telegram`, run `inko telegram setup`. Plugins are installed
+separately and run with your account's permissions. Built-in commands take
+precedence.
+
 ## MCP servers
 
 From an owner terminal on the hub, register a trusted server and choose
