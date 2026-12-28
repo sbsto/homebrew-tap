@@ -1,6 +1,6 @@
 cask "inko-app" do
-  version "0.1.18"
-  sha256 "bc58fad257f7b9e9d173aecb8f6a6a2bb0afb9b3e57a55a684af4feaa1bfdd45"
+  version "0.1.19"
+  sha256 "167a98262ab92568acde7c71258e6eef86e25ae8a80d10c1bb0152f75806c28b"
 
   url "https://github.com/sbsto/homebrew-tap/releases/download/inko-app-v#{version}/Inko-#{version}-universal.zip"
   name "Inko"
@@ -20,6 +20,6 @@ cask "inko-app" do
     Inko.app is ad-hoc signed and not notarized yet.
     On first launch on macOS Sequoia, either:
       - Open System Settings > Privacy & Security and click "Open Anyway", or
-      - Run: xattr -cr /Applications/Inko.app
+      - Run: xattr -dr com.apple.quarantine /Applications/Inko.app
   EOS
 end
