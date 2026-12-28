@@ -65,8 +65,15 @@ The app checks for exactly `lab-mgr` on your own network. If that name is
 already taken, pair on the existing hub or ask your admin about the name.
 The bridge starts at login. Keep the Mac awake and connected to use it.
 On a fresh Mac, state lives in `~/.config/inko/phone` and the LaunchAgent
-is `~/Library/LaunchAgents/com.sbsto.inko.phone.plist`. Remote hubs require
-pairing on the hub itself. Linux still uses a separately configured service.
+is `~/Library/LaunchAgents/com.sbsto.inko.phone.plist`. After a CLI upgrade,
+`inko pair` checks and refreshes the bridge when needed. Phones may briefly
+disconnect. Paired devices and revocations stay in place. The previous
+executable is kept under `phone/.previous-*`.
+
+Remote hubs require pairing on the hub itself. Switching to a remote hub
+leaves this Mac's bridge installed. Use `inko devices --local` and
+`inko revoke DEVICE_ID --local` to manage phones already paired with the Mac.
+Linux still uses a separately configured service.
 
 ## mise
 
