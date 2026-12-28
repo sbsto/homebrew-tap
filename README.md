@@ -34,7 +34,7 @@ Install [Rex](https://www.superlogical.com/rex/) with its CLI and sign in to
 OpenCode, Codex or agy. Open a local Rex terminal in your project and run:
 
 ```sh
-inko init
+inko init --workspace "$PWD"
 ```
 
 Choose an installed AI client and a model with the arrow keys, then press
@@ -43,6 +43,11 @@ your chat.
 Run `inko` to return, or `inko hub` to see which hub you are using.
 Agents can run commands and edit files with your account's permissions.
 Use a project and AI provider you trust.
+
+Inko passes folder trust when it opens Codex in the project you select,
+without editing your Codex settings. Hook approvals stay with Codex.
+Older hubs didn't record whether you chose the initial folder explicitly.
+To confirm it, run `inko init --workspace "$PWD"` once in that same folder.
 
 To connect to an existing hub on a trusted, paired Rex host, use
 `inko connect HOST` instead of `inko init`.
