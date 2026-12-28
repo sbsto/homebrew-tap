@@ -1,6 +1,6 @@
 cask "inko-app" do
-  version "0.1.19"
-  sha256 "167a98262ab92568acde7c71258e6eef86e25ae8a80d10c1bb0152f75806c28b"
+  version "0.1.20"
+  sha256 "98b5c934ff2320d51f214bff53f41562d02d71ac359f76524265d8c3f3501e96"
 
   url "https://github.com/sbsto/homebrew-tap/releases/download/inko-app-v#{version}/Inko-#{version}-universal.zip"
   name "Inko"
