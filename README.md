@@ -47,6 +47,27 @@ Use a project and AI provider you trust.
 To connect to an existing hub on a trusted, paired Rex host, use
 `inko connect HOST` instead of `inko init`.
 
+## Pair an iPhone with your Mac
+
+After `inko init`, open Tailscale on the Mac and sign in. Run `inko pair`
+in a private terminal on the Mac. Inko installs a per-user phone bridge
+and opens Tailscale in your browser. Approve **lab-mgr** with the same
+account. Your network needs MagicDNS and HTTPS certificates enabled.
+Issuing the first certificate can take a minute. Tailscale certificates
+publish the bridge DNS name in public certificate transparency logs.
+
+Sign into Inko on the iPhone with that account. Scan the QR code or paste
+the entire line containing the host and six-digit code. It expires after
+five minutes or three incorrect attempts. Run `inko devices` to see paired
+phones and `inko revoke DEVICE_ID` to disconnect one.
+
+The app checks for exactly `lab-mgr` on your own network. If that name is
+already taken, pair on the existing hub or ask your admin about the name.
+The bridge starts at login. Keep the Mac awake and connected to use it.
+On a fresh Mac, state lives in `~/.config/inko/phone` and the LaunchAgent
+is `~/Library/LaunchAgents/com.sbsto.inko.phone.plist`. Remote hubs require
+pairing on the hub itself. Linux still uses a separately configured service.
+
 ## mise
 
 On Mac or Linux:
