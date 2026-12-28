@@ -61,8 +61,11 @@ the entire line containing the host and six-digit code. It expires after
 five minutes or three incorrect attempts. Run `inko devices` to see paired
 phones and `inko revoke DEVICE_ID` to disconnect one.
 
-The app checks for exactly `lab-mgr` on your own network. If that name is
-already taken, pair on the existing hub or ask your admin about the name.
+The Mac bridge uses `lab-mgr` on your own network. If that name is already
+taken, pair on the existing hub. If Tailscale assigned a suffix such as
+`lab-mgr-1`, ask your admin to confirm which device is the new bridge in
+Tailscale Machines. Once the old name is free, rename the new bridge to
+`lab-mgr` and rerun `inko pair`. Keep the private state directory intact.
 The bridge starts at login. Keep the Mac awake and connected to use it.
 On a fresh Mac, state lives in `~/.config/inko/phone` and the LaunchAgent
 is `~/Library/LaunchAgents/com.sbsto.inko.phone.plist`. After a CLI upgrade,
@@ -70,8 +73,10 @@ is `~/Library/LaunchAgents/com.sbsto.inko.phone.plist`. After a CLI upgrade,
 disconnect. Paired devices and revocations stay in place. The previous
 executable is kept under `phone/.previous-*`.
 
-Remote hubs require pairing on the hub itself. Switching to a remote hub
-leaves this Mac's bridge installed. Use `inko devices --local` and
+Remote hubs require pairing on the hub itself. With the updated bridge,
+switching to a remote hub pauses this Mac's phone network listener until
+you select the local hub again. Its Tailscale registration and name remain
+reserved. Use `inko devices --local` and
 `inko revoke DEVICE_ID --local` to manage phones already paired with the Mac.
 Linux still uses a separately configured service.
 
@@ -131,8 +136,8 @@ are visible to the agent. Only register programs you trust with your account.
 Use `inko users add NAME`, then `inko rooms create ROOM AGENT NAME` and
 `inko rooms list`. A room shares its entire text history with its members.
 Use a dedicated agent: it keeps its native session, workspace and tool
-permissions. Pairing another person's device requires a matching phone edge,
-which is installed separately from the CLI.
+permissions. On a local Mac hub, `inko pair --user NAME` sets up the bundled
+phone bridge. On Linux, configure the phone service first.
 
 ## Manual downloads
 
