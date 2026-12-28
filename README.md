@@ -155,16 +155,24 @@ Verify the checksum before extracting. The Mac archives include `install-mac.sh`
 
 ## Updates
 
-On a Mac hosting its own hub, Homebrew installations from v0.2.15 support
-`inko update --check` and `inko update`. The first reads the published
-formula and running hub version without changing services. The second waits
-briefly for work to finish, upgrades the formula if needed, activates the
+Use `inko version`, `inko --version` or `inko -v` to see the installed CLI
+version, even before choosing a hub. `inko version --json` returns a
+`version` string. The running hub may still be on an earlier version.
+
+On a Mac hosting its own hub, use `inko update --check` and `inko update`.
+These commands support Homebrew from v0.2.15 and mise from v0.2.16.
+The first reads the published version and running hub version without
+changing services. The second waits briefly for work to finish, upgrades
+the installation that started the command if needed, activates the
 new hub and refreshes an installed phone bridge. Phones may disconnect
 briefly and pending invitations expire. Paired devices remain registered.
 If work is still active or held, finish it and retry. If the CLI is already
 current, retrying can finish activation without downloading it again.
 
-For an older Homebrew CLI, upgrade `sbsto/tap/inko` once with Homebrew
-before using the new updater. Remote hubs must be updated on their host.
-For mise, use `mise upgrade github:sbsto/homebrew-tap` between turns, then
-reopen Inko. Linux services remain under your service manager's control.
+For an older CLI, upgrade `sbsto/tap/inko` once with Homebrew or use
+`mise upgrade --global --no-prune github:sbsto/homebrew-tap` for mise.
+The mise updater checks the active global installation. It leaves pinned
+versions alone. To opt in, set `version = "latest"` for
+`github:sbsto/homebrew-tap` in your global mise config.
+Remote hubs must be updated on their host. Linux services remain under
+your service manager's control.
