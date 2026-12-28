@@ -76,11 +76,23 @@ inko mcp --help
 use `--default off` for sensitive services. Plan mode keeps the same grants.
 Codex receives a bridge on managed launches. OpenCode and Antigravity can use
 `inko mcp tools` and `inko mcp call docs__search` in managed turns.
+For native tools, run `inko mcp install opencode` or `inko mcp install agy`
+from an owner terminal on each execution host between turns. Replace
+`install` with `uninstall` to remove a managed adapter. The bundled Rex
+interface has an MCP panel under **Ctrl+5**.
 
 Use `--auth token` for a hidden prompt or `--auth oauth` followed by
 `inko mcp login NAME`. Use `--secret-env NAME` for local stdio credentials.
 Keep secrets out of URLs, descriptions and command arguments. Tool results
 are visible to the agent. Only register programs you trust with your account.
+
+## Shared rooms
+
+Use `inko users add NAME`, then `inko rooms create ROOM AGENT NAME` and
+`inko rooms list`. A room shares its entire text history with its members.
+Use a dedicated agent: it keeps its native session, workspace and tool
+permissions. Pairing another person's device requires a matching phone edge,
+which is installed separately from the CLI.
 
 ## Manual downloads
 
