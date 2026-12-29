@@ -1,6 +1,6 @@
 cask "paraflow" do
-  version "1.0.0"
-  sha256 "1add28c260374a4aa71684ed237c8b617f033efcfff99bcc4cb8b54b3762577e"
+  version "1.0.1"
+  sha256 "06e7ef4fa8622deacfa974daeccbb8f9064ca6763823011475a89b4fea24f983"
 
   url "https://github.com/sbsto/homebrew-tap/releases/download/paraflow-v#{version}/Paraflow-#{version}-arm64.zip"
   name "Paraflow"
