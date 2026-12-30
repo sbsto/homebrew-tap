@@ -1,29 +1,29 @@
 class Inko < Formula
   desc "Run a team of AI agents on your Mac or Linux machine"
   homepage "https://github.com/sbsto/homebrew-tap"
-  version "0.2.37"
+  version "0.2.38"
 
   on_macos do
     on_arm do
-      url "https://github.com/sbsto/homebrew-tap/releases/download/v0.2.37/inko-darwin-arm64.tar.gz"
-      sha256 "4deeff2dc744e87fd730f0efcaf3ce9918667def0958525b3b1a1bfcdffc3d1a"
+      url "https://github.com/sbsto/homebrew-tap/releases/download/v0.2.38/inko-darwin-arm64.tar.gz"
+      sha256 "8ca32881e972d79e8ad70180e785cdedbc25edf6ac00f2ed249bb513fcf1ca38"
     end
 
     on_intel do
-      url "https://github.com/sbsto/homebrew-tap/releases/download/v0.2.37/inko-darwin-amd64.tar.gz"
-      sha256 "f50715bb76a15653f799d23841cba633320df9c9ff4846c606b89a8e186988d4"
+      url "https://github.com/sbsto/homebrew-tap/releases/download/v0.2.38/inko-darwin-amd64.tar.gz"
+      sha256 "8bc03c797fd3b05ef403cb007a6ba32ff304d61bf62efbf45a4133ecb8b3d276"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/sbsto/homebrew-tap/releases/download/v0.2.37/inko-linux-amd64.tar.gz"
-      sha256 "d33285ad18eb36a35bb15b166bf7daa709ca4c506b0757f48a8abc9f2d022bbe"
+      url "https://github.com/sbsto/homebrew-tap/releases/download/v0.2.38/inko-linux-amd64.tar.gz"
+      sha256 "b454d80a817ec4575bea56bdb7b8992944c6dcee0d751bfb780be380eea4ace0"
     end
 
     on_arm do
-      url "https://github.com/sbsto/homebrew-tap/releases/download/v0.2.37/inko-linux-arm64.tar.gz"
-      sha256 "4c3f37415554329e6b56a4482c52a51e57e573f287cc354d6627c0c7174306ad"
+      url "https://github.com/sbsto/homebrew-tap/releases/download/v0.2.38/inko-linux-arm64.tar.gz"
+      sha256 "c6b8dafa08eb35ace62e3f6dd40b551792d65e47e6e871f6c0d4b73c72cc2aa9"
     end
   end
 
